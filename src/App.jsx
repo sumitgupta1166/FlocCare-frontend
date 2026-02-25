@@ -4,7 +4,6 @@ import PromptForm from "./components/PromptForm";
 import BlogList from "./components/BlogList";
 import BlogViewer from "./components/BlogViewer";
 import { api } from "./api";
-
 function App() {
   const [blogs, setBlogs] = useState([]);
   const [selectedBlog, setSelectedBlog] = useState(null);
